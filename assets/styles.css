@@ -398,15 +398,15 @@ table {
       justify-self: flex-end;
       padding-inline-end: var(--size-400);
     }
+  }
+  
+  .required {
+    color: var(--important-red);
+    font-weight: var(--medium-weight);
+  }
 
-    .required {
-      color: var(--important-red);
-      font-weight: var(--medium-weight);
-    }
-
-    form {
-      margin-block: var(--size-50);
-    }
+  form {
+    margin-block: var(--size-50);
   }
 }
 
