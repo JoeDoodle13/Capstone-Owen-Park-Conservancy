@@ -154,7 +154,8 @@ table {
 
     h1 {
       margin-block-start: calc(var(--size-400) + var(--size-100));
-      font-size: clamp(var(--size-400), var(--size-400) + 1vw, var(--size-500));
+      /* the formula for the center value proportionally grows h1 with nav */
+      font-size: clamp(var(--size-400), (100vw - 1rem) / 15, 4.5rem);
     }
   }
 
@@ -196,16 +197,14 @@ table {
 
   /* Add page-level layout and composition classes here. */
   /* Does it place major regions of the page, ie header, main grid, footer, etc */
+  
   header,
   main {
     margin-inline: auto;
+    width: min(100%, 70% + 9rem, 56rem);
   }
   header {
     text-align: center;
-    width: min(100%, 70% + 12rem, 65rem);
-  }
-  main {
-    width: min(100%, 70% + 9rem, 48rem);
   }
 
   nav ul {
@@ -344,6 +343,10 @@ table {
     font-weight: var(--light-weight);
   }
 
+  .map {
+    display: none;
+  }
+
   /* home page */
   @media (min-width: 46rem) {
     .key-header {
@@ -369,6 +372,10 @@ table {
 
     .home-page .key-container h2 {
       margin: 0;
+    }
+
+    .map {
+      display: block;
     }
   }
 
@@ -399,7 +406,7 @@ table {
       padding-inline-end: var(--size-400);
     }
   }
-  
+
   .required {
     color: var(--important-red);
     font-weight: var(--medium-weight);
