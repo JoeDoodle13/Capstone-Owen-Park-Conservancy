@@ -252,24 +252,24 @@ table {
 
   /* images */
   .about-image-container,
-  .activities-content-image-container {
+  .content-image-container {
     text-align: center;
     margin-block-start:var(--space-for-images);
   }
 
   /* about images, grid */
   .about-image-container figure,
-  .activities-content-image-container figure {
+  .content-image-container figure {
     margin-inline: auto;
     margin-block-end: var(--space-for-images);
     width: clamp(100%, 100% - 10vw, 45rem);
     height: 100%;
   }
   .about-image,
-  .activities-content-image {
+  .content-image {
     width: 80%;
   }
-  .activities-content-image {
+  .content-image {
     width: 100%;
       height: max(34rem, min(34vw, 34rem));
       object-fit: cover;
