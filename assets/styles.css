@@ -73,7 +73,8 @@ table {
     --highlight-background-green: #2E514C;
     --decoration-background: 
     /* #ffec1c8a; */
-    #53bf8e6c;
+    /* #53bf8e6c; */
+    #2E514C;
     --important-red: #FF4D2E;
 
     --light-weight: 400;
