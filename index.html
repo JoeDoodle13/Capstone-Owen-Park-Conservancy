@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Owen Park Conservancy | Home</title>
     <link rel="stylesheet" href="./assets/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap">
 </head>
 
 <body>
@@ -19,21 +22,26 @@
             </ul>
         </nav>
         <picture>
-            <!-- 560, 960, 1920 -->
-            <!-- <source 
-                type="image/webp" 
-                srcset=".webp w, .webp w"
-                sizes="(min-width: px)px, vw"
+            <source class="hero"
+                type="image/webp"
+                srcset="
+                    ./assets/images+icons/trail-winding-560.webp 560w, 
+                    ./assets/images+icons/trail-winding-960.webp 960w, 
+                    ./assets/images+icons/trail-winding-1920.webp 1920w"
+                sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
             />
-            same, but jpeg -->
             <source class="hero"
                 type="image/jpeg"
-                srcset="./assets/images+icons/trail-winding-560.jpg 560w, ./assets/images+icons/trail-winding-960.jpg 960w, ./assets/images+icons/trail-winding-1920.jpg 1920w"
+                srcset="
+                    ./assets/images+icons/trail-winding-560.jpg 560w, 
+                    ./assets/images+icons/trail-winding-960.jpg 960w, 
+                    ./assets/images+icons/trail-winding-1920.jpg 1920w"
                 sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
             />
             <img class="hero"
                 src="./assets/images+icons/trail-winding-960.jpg" 
-                alt="(not complete)"
+                alt="A dirt trail in the forest turning left during late spring with lots of bright green foliage 
+                and daylight seeping through the leaves."
                 width="960px"
                 height="720px"
             />
@@ -103,36 +111,119 @@
         <section>
             <h2>Photos</h2>
             <figure class="content-image-container">
-                <img 
-                    class="content-image"
-                    src="./assets/images+icons/autumn-the-canopy-1.jpg" 
-                    alt="(not complete)">
-                <figcaption>Small leaves, turned lime green by the sunlight, contrasting against the dark green 
-                    leaves of another tree in the shade in the background.</figcaption>
+                <picture>
+                    <source class="content-image"
+                        type="image/webp"
+                        srcset="
+                            ./assets/images+icons/autumn-the-canopy-1-560.webp 560w, 
+                            ./assets/images+icons/autumn-the-canopy-1-960.webp 960w, 
+                            ./assets/images+icons/autumn-the-canopy-1-1920.webp 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <source class="content-image"
+                        type="image/jpeg"
+                        srcset="
+                            ./assets/images+icons/autumn-the-canopy-1-560.jpg 560w, 
+                            ./assets/images+icons/autumn-the-canopy-1-960.jpg 960w, 
+                            ./assets/images+icons/autumn-the-canopy-1-1920.jpg 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <img
+                        class="content-image"
+                        src="./assets/images+icons/autumn-the-canopy-1.jpg" 
+                        alt="An amber colored canopy with a few clouds peaking through during a sunny autumn evening."
+                        width="960px"
+                        height="720px"
+                    />
+                </picture>
+                <figcaption>Trees during autumn.</figcaption>
             </figure>
             <figure class="content-image-container">
-                <img 
-                    class="content-image"
-                    src="./assets/images+icons/autumn-the-canopy-2.jpg" 
-                    alt="(not complete)"
-                />
-                <figcaption>(caption)</figcaption>
+                <picture>
+                    <source class="content-image"
+                        type="image/webp"
+                        srcset="
+                            ./assets/images+icons/autumn-the-canopy-2-560.webp 560w, 
+                            ./assets/images+icons/autumn-the-canopy-2-960.webp 960w, 
+                            ./assets/images+icons/autumn-the-canopy-2-1920.webp 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <source class="content-image"
+                        type="image/jpeg"
+                        srcset="
+                            ./assets/images+icons/autumn-the-canopy-2-560.jpg 560w, 
+                            ./assets/images+icons/autumn-the-canopy-2-960.jpg 960w, 
+                            ./assets/images+icons/autumn-the-canopy-2-1920.jpg 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <img
+                        class="content-image"
+                        src="./assets/images+icons/autumn-the-canopy-2.jpg" 
+                        alt="A stark contrast between the silhouettes of tree trunks against the amber colored canopy 
+                            with a few clouds peaking through during a sunny autumn evening."
+                        width="960px"
+                        height="720px"
+                    />
+                </picture>
+                <figcaption>Trees during autumn.</figcaption>
             </figure>
             <figure class="content-image-container">
-                <img 
-                    class="content-image"
-                    src="./assets/images+icons/autumn-under-the-canopy.jpg" 
-                    alt="(not complete)"
-                />
-                <figcaption>(caption)</figcaption>
+                <picture>
+                    <source class="content-image"
+                        type="image/webp"
+                        srcset="
+                            ./assets/images+icons/autumn-under-the-canopy-560.webp 560w, 
+                            ./assets/images+icons/autumn-under-the-canopy-960.webp 960w, 
+                            ./assets/images+icons/autumn-under-the-canopy-1920.webp 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <source class="content-image"
+                        type="image/jpeg"
+                        srcset="
+                            ./assets/images+icons/autumn-under-the-canopy-560.jpg 560w, 
+                            ./assets/images+icons/autumn-under-the-canopy-960.jpg 960w, 
+                            ./assets/images+icons/autumn-under-the-canopy-1920.jpg 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <img 
+                        class="content-image"
+                        src="./assets/images+icons/autumn-under-the-canopy.jpg" 
+                        alt="Scattered leaves across the forest floor during a sunny autumn day with a rich gold canopy 
+                        in the background. "
+                        width="960px"
+                        height="720px"
+                    />
+                </picture>
+                <figcaption>Trees during autumn.</figcaption>
             </figure>
             <figure class="content-image-container">
-                <img 
-                    class="content-image trail-with-plants-foreground"
-                    src="./assets/images+icons/trail-with-plants-foreground.jpg" 
-                    alt="(not complete)"
-                />
-                <figcaption>(caption)</figcaption>
+                <!-- add cropped image at max width -->
+                <picture>
+                    <source class="content-image"
+                        type="image/webp"
+                        srcset="
+                            ./assets/images+icons/trail-with-plants-foreground-420.webp 420w, 
+                            ./assets/images+icons/trail-with-plants-foreground-960.webp 960w, 
+                            ./assets/images+icons/trail-with-plants-foreground-1920.webp 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <source class="content-image"
+                        type="image/jpeg"
+                        srcset="
+                            ./assets/images+icons/trail-with-plants-foreground-420.jpg 420w, 
+                            ./assets/images+icons/trail-with-plants-foreground-960.jpg 960w, 
+                            ./assets/images+icons/trail-with-plants-foreground-1920.jpg 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <img 
+                        class="content-image trail-with-plants-foreground"
+                        src="./assets/images+icons/trail-with-plants-foreground-960.jpg" 
+                        alt="A part of the trail in the forest that opens up, letting plenty of light come through."
+                        width: 960
+                        height: 1280
+                        />
+                    </picture>
+                <figcaption>An opening in the trail.</figcaption>
             </figure>
         </section>
     </main>
