@@ -240,6 +240,8 @@ table {
   /* hero images */
   .hero {
     margin-block-start: var(--space-for-images);
+    width: 100%;
+    height: 100%;
   }
   @media (min-width: 43rem) {
     img.hero{
@@ -256,8 +258,6 @@ table {
     text-align: center;
     margin-block-start:var(--space-for-images);
   }
-
-  /* about images, grid */
   .about-image-container figure,
   .content-image-container figure {
     margin-inline: auto;
@@ -271,9 +271,9 @@ table {
   }
   .content-image {
     width: 100%;
-      height: max(34rem, min(34vw, 34rem));
-      object-fit: cover;
-      object-position: 50% 75%;
+    height: max(34rem, min(34vw, 34rem));
+    object-fit: cover;
+    object-position: 50% 75%;
   }
   .ski-trail,
   .snow-3 {
@@ -281,6 +281,10 @@ table {
   }
   .ski-trail {
     height: max(27rem, min(27vw, 27rem));
+  }
+  .trail-with-plants-foreground {
+    height: max(43rem, min(43vw, 43rem));
+    object-position: 50% 25%;
   }
 
   @media (min-width: 60rem) {
@@ -296,8 +300,6 @@ table {
       height: 100%;
     }
   }
-
-  /* activities images */
 }
 
 

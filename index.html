@@ -18,11 +18,26 @@
                 <li><a href="./contact.html">Contact</a></li>
             </ul>
         </nav>
-        <img 
-            class="hero"
-            src="./assets/images+icons/trail-winding.jpg" 
-            alt="(not complete)"
-        />
+        <picture>
+            <!-- 560, 960, 1920 -->
+            <!-- <source 
+                type="image/webp" 
+                srcset=".webp w, .webp w"
+                sizes="(min-width: px)px, vw"
+            />
+            same, but jpeg -->
+            <source class="hero"
+                type="image/jpeg"
+                srcset="./assets/images+icons/trail-winding-560.jpg 560w, ./assets/images+icons/trail-winding-960.jpg 960w, ./assets/images+icons/trail-winding-1920.jpg 1920w"
+                sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+            />
+            <img class="hero"
+                src="./assets/images+icons/trail-winding-960.jpg" 
+                alt="(not complete)"
+                width="960px"
+                height="720px"
+            />
+        </picture>
     </header>
     <main>
         <div class="key-parent home-page">
@@ -51,22 +66,25 @@
                 </div>
             </section>
             <!-- <section class="key-container key-content map">
-                <iframe 
-                    id="mapIframe"
-                    title="Map Location of Owen Park Conservancy in Madison, WI." 
-                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5829.172918934693!2d-89.4891222!3d43.0711644!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8807ae912bea4635%3A0x49eb6ae22be8aae4!2s6021%20Old%20Sauk%20Rd%2C%20Madison%2C%20WI%2053705!5e0!3m2!1sen!2sus!4v1796004993093!5m2!1sen!2sus" 
-                    width="600" 
-                    height="450" 
-                    style="border:0;" 
-                    allowfullscreen="" 
-                    loading="lazy" 
-                    referrerpolicy="strict-origin-when-cross-origin">
-                </iframe>
-                <img 
-                    id="mapImg"
-                    alt="Map Location of Owen Park Conservancy in Madison, WI." 
-                    src="./assets/images+icons/owen-park-map-image.png"
-                />
+                <picture>
+                    <iframe 
+                        media="(prefers-color-scheme: dark)"
+                        id="mapIframe"
+                        title="Map Location of Owen Park Conservancy in Madison, WI." 
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5829.172918934693!2d-89.4891222!3d43.0711644!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8807ae912bea4635%3A0x49eb6ae22be8aae4!2s6021%20Old%20Sauk%20Rd%2C%20Madison%2C%20WI%2053705!5e0!3m2!1sen!2sus!4v1796004993093!5m2!1sen!2sus" 
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                    <img 
+                        id="mapImg"
+                        alt="Map Location of Owen Park Conservancy in Madison, WI." 
+                        src="./assets/images+icons/owen-park-map-image.png"
+                    />
+                </picture>
             </section> -->
         </div>
         
@@ -84,28 +102,36 @@
         
         <section>
             <h2>Photos</h2>
-            <figure>
-                <!-- TO DO: finish alt, caption, sizing -->
+            <figure class="content-image-container">
                 <img 
+                    class="content-image"
                     src="./assets/images+icons/autumn-the-canopy-1.jpg" 
                     alt="(not complete)">
                 <figcaption>Small leaves, turned lime green by the sunlight, contrasting against the dark green 
                     leaves of another tree in the shade in the background.</figcaption>
             </figure>
-            <figure>
-                <!-- TO DO: finish alt, caption, sizing -->
-                <img src="./assets/images+icons/autumn-the-canopy-2.jpg" alt="(not complete)">
-                <figcaption>(caption)</figcaption>
-            </figure>
-            <figure>
-                <!-- TO DO: finish alt, caption, sizing -->
-                <img src="./assets/images+icons/autumn-under-the-canopy.jpg" alt="(not complete)">
-                <figcaption>(caption)</figcaption>
-            </figure>
-            <figure>
-                <!-- TO DO: finish alt, caption, sizing -->
+            <figure class="content-image-container">
                 <img 
-                    src="./assets/images+icons/trail-with-plants-foreground.jpg" alt="(not complete)">
+                    class="content-image"
+                    src="./assets/images+icons/autumn-the-canopy-2.jpg" 
+                    alt="(not complete)"
+                />
+                <figcaption>(caption)</figcaption>
+            </figure>
+            <figure class="content-image-container">
+                <img 
+                    class="content-image"
+                    src="./assets/images+icons/autumn-under-the-canopy.jpg" 
+                    alt="(not complete)"
+                />
+                <figcaption>(caption)</figcaption>
+            </figure>
+            <figure class="content-image-container">
+                <img 
+                    class="content-image trail-with-plants-foreground"
+                    src="./assets/images+icons/trail-with-plants-foreground.jpg" 
+                    alt="(not complete)"
+                />
                 <figcaption>(caption)</figcaption>
             </figure>
         </section>
