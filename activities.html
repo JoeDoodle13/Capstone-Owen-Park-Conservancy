@@ -21,11 +21,30 @@
                 <li><a href="./contact.html">Contact</a></li>
             </ul>
         </nav>
-        <img 
-            class="hero"
-            src="./assets/images+icons/trail-hero.jpg" 
-            alt="The trail in the forest during a sunny early summer day with short plants along the forest floor."
-        />
+        <picture>
+            <source class="hero"
+                type="image/webp"
+                srcset="
+                    ./assets/images+icons/trail-hero-560.webp 560w, 
+                    ./assets/images+icons/trail-hero-960.webp 960w, 
+                    ./assets/images+icons/trail-hero-1920.webp 1920w"
+                sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+            />
+            <source class="hero"
+                type="image/jpeg"
+                srcset="
+                    ./assets/images+icons/trail-hero-560.jpg 560w, 
+                    ./assets/images+icons/trail-hero-960.jpg 960w, 
+                    ./assets/images+icons/trail-hero-1920.jpg 1920w"
+                sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+            />
+            <img class="hero"
+                src="./assets/images+icons/trail-hero-960.jpg" 
+                alt="The trail in the forest during a sunny early summer day with short plants along the forest floor."
+                width="960px"
+                height="720px"
+            />
+        </picture>
     </header>
     <main>
         
@@ -59,11 +78,30 @@
             </h2>
             <p>(text)</p>
             <figure class="content-image-container">
-                <img 
-                    class="content-image"
-                    src="./assets/images+icons/trail-with-tree-foreground.jpg" 
-                    alt="The trail in the forest, turning right behind a narrow oak tree."
-                />
+                <picture>
+                    <source class="content-image"
+                        type="image/webp"
+                        srcset="
+                            ./assets/images+icons/trail-with-tree-foreground-560.webp 560w, 
+                            ./assets/images+icons/trail-with-tree-foreground-960.webp 960w, 
+                            ./assets/images+icons/trail-with-tree-foreground-1920.webp 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <source class="content-image"
+                        type="image/jpeg"
+                        srcset="
+                            ./assets/images+icons/trail-with-tree-foreground-560.jpg 560w, 
+                            ./assets/images+icons/trail-with-tree-foreground-960.jpg 960w, 
+                            ./assets/images+icons/trail-with-tree-foreground-1920.jpg 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <img class="content-image"
+                        src="./assets/images+icons/trail-with-tree-foreground-960.jpg" 
+                        alt="The trail in the forest, turning right behind a narrow oak tree."
+                        width="960px"
+                        height="720px"
+                    />
+                </picture>
                 <figcaption>(caption)</figcaption>
             </figure>
         </section>
@@ -71,11 +109,30 @@
         <section>
             <h2>Cross Country Skiing</h2>
             <figure class="content-image-container">
-                <img 
-                    class="content-image ski-trail"
-                    src="./assets/images+icons/ski-trail.jpg" 
-                    alt="Ski tracks along the freshly fallen snow in the prairie section."
-                />
+                <picture>
+                    <source class="content-image ski-trail"
+                        type="image/webp"
+                        srcset="
+                            ./assets/images+icons/ski-trail-560.webp 560w, 
+                            ./assets/images+icons/ski-trail-960.webp 960w, 
+                            ./assets/images+icons/ski-trail-1920.webp 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <source class="content-image ski-trail"
+                        type="image/jpeg"
+                        srcset="
+                            ./assets/images+icons/ski-trail-560.jpg 560w, 
+                            ./assets/images+icons/ski-trail-960.jpg 960w, 
+                            ./assets/images+icons/ski-trail-1920.jpg 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <img class="content-image ski-trail"
+                        src="./assets/images+icons/snow-2-960.jpg" 
+                        alt="Ski tracks along the freshly fallen snow in the prairie section."
+                        width="960px"
+                        height="720px"
+                    />
+                </picture>
                 <figcaption>(caption)</figcaption>
             </figure>
             <li class="card">
@@ -84,20 +141,57 @@
             </li>
             <p>(text)</p>
             <figure class="content-image-container">
-                <img 
-                    class="content-image"
-                    src="./assets/images+icons/snow-2.jpg" 
-                    alt="Bare trees and bushes covered in a layer of snow from a recent blizzard."
-                />
+                <picture>
+                    <source class="content-image"
+                        type="image/webp"
+                        srcset="
+                            ./assets/images+icons/snow-2-560.webp 560w, 
+                            ./assets/images+icons/snow-2-960.webp 960w, 
+                            ./assets/images+icons/snow-2-1920.webp 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <source class="content-image"
+                        type="image/jpeg"
+                        srcset="
+                            ./assets/images+icons/snow-2-560.jpg 560w, 
+                            ./assets/images+icons/snow-2-960.jpg 960w, 
+                            ./assets/images+icons/snow-2-1920.jpg 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <img class="content-image"
+                        src="./assets/images+icons/snow-2-960.jpg" 
+                        alt="Bare trees and bushes covered in a layer of snow from a recent blizzard."
+                        width="960px"
+                        height="720px"
+                    />
+                </picture>
                 <figcaption>(caption)</figcaption>
             </figure>
             <figure class="content-image-container">
-                <img 
-                    
-                    class="content-image snow-3"
-                    src="./assets/images+icons/snow-3.jpg" 
-                    alt="Bare trees and bushes covered in a layer of snow from a recent blizzard, with prominent evergreen trees in the background. "
-                />
+                <picture>
+                    <source class="content-image snow-3"
+                        type="image/webp"
+                        srcset="
+                            ./assets/images+icons/snow-3-560.webp 560w, 
+                            ./assets/images+icons/snow-3-960.webp 960w, 
+                            ./assets/images+icons/snow-3-1920.webp 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <source class="content-image snow-3"
+                        type="image/jpeg"
+                        srcset="
+                            ./assets/images+icons/snow-3-560.jpg 560w, 
+                            ./assets/images+icons/snow-3-960.jpg 960w, 
+                            ./assets/images+icons/snow-3-1920.jpg 1920w"
+                        sizes="(max-width: 60rem) 960px, calc(100vw - 6rem)"
+                    />
+                    <img class="content-image snow-3"
+                        src="./assets/images+icons/snow-3-960.jpg" 
+                        alt="Bare trees and bushes covered in a layer of snow from a recent blizzard, with prominent evergreen trees in the background. "
+                        width="960px"
+                        height="720px"
+                    />
+                </picture>
                 <figcaption>(caption)</figcaption>
             </figure>
         </section>
