@@ -71,6 +71,9 @@ table {
     --highlight-text-green: #53bf8f;
     --base-green: #33835f;
     --highlight-background-green: #2E514C;
+    --decoration-background: 
+    /* #ffec1c8a; */
+    #53bf8e6c;
     --important-red: #FF4D2E;
 
     --light-weight: 400;
@@ -86,6 +89,8 @@ table {
     --size-300: 2rem;
     --size-400: 3rem;
     --size-500: 4rem;
+
+    --space-for-images: clamp(var(--size-100) + 1vw, 2vw, var(--size-200));
 
     --radius: 0.75rem;
     --focus: 3px solid var(--base);
@@ -153,7 +158,7 @@ table {
     }
 
     h1 {
-      margin-block-start: calc(var(--size-400) + var(--size-100));
+      margin-block-start: var(--size-500);
       font-size: clamp(var(--size-400), (100vw - 1.5rem) / 16, 4.7rem);
     }
   }
@@ -189,6 +194,10 @@ table {
   /* TO-DO: round edges of about and contact when highlighted */
   nav a {
     color: var(--ivory);
+  }
+
+  footer {
+    margin-block-start: min(calc(6rem + 10vw), 14rem);
   }
 }
 
@@ -227,8 +236,46 @@ table {
       padding: var(--size-100);
     }
   }
+  /* hero images */
+  .hero {
+    margin-block-start: var(--space-for-images);
+  }
+
+  @media (min-width: 43rem) {
+    img.hero{
+      width: 100%;
+      height: max(27rem, min(27vw, 27rem));
+      object-fit: cover;
+      object-position: center;
+    }
+  }
 
   /* about images, grid */
+  .about-image-container {
+    text-align: center;
+  }
+
+  .about-image-container figure {
+    margin-block-end: var(--space-for-images);
+  }
+
+  .about-image-container img {
+    width: 80%;
+  }
+
+  @media (min-width: 60rem) {
+    .about-image-container {
+      display: flex;
+      justify-content: center;
+      background-color: var(--decoration-background);
+      padding: 2rem;
+      gap: 1.5rem;
+      /* 896px , 56rem total, 18.666rem per image */
+    }
+    .about-image-container img {
+      width: 18rem;
+    }
+  }
 }
 
 
@@ -309,6 +356,7 @@ table {
     padding-inline-start: var(--gutter);
 
     /* background-color: white; */
+    margin-block-start: var(--space-for-images);
     border: 2px solid var(--highlight-text-green);
     border-radius: 2rem;
     padding-block-end: var(--size-300);
