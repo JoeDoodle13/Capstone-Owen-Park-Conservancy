@@ -70,7 +70,9 @@ table {
     --ivory: #fffef4;
     --button-green: #7ce1b4;
     --highlight-text-green: #53bf8f;
+    /* #53bf8f; */
     --base-green: #33835f;
+    /* #216345; */
     --highlight-background-green: #2E514C;
     --decoration-background: 
     /* #ffec1c8a; */
@@ -115,7 +117,7 @@ table {
     font-family: var(--content-font);
     line-height: 1.5;
     font-size: 1.125rem;
-    margin-inline: var(--size-300);
+    margin-inline: clamp(0.75rem, 0.75rem + 3vw, var(--size-400));
   }
 
   img,
@@ -142,7 +144,7 @@ table {
 
   /*  header  */
   h1 {
-    font-size: calc(var(--size-200) + 4vw);
+    font-size: calc(var(--size-200) + 1.5vw);
     font-weight: var(--heavy-weight);
     line-height: 1.125;
     margin-block-end: clamp(var(--size-100) + 1vw, 2vw, var(--size-200));
@@ -154,7 +156,10 @@ table {
     overflow-wrap: break-word;
   }
   /* use container */
-  @container (min-width: 300px) {
+  @container (min-width: 18rem) {
+    h1 {
+      font-size: calc(var(--size-200) + 3vw);
+    }
     .title {
       text-align: center;
     }
@@ -164,7 +169,6 @@ table {
     .title {
       display: inline;
     }
-
     h1 {
       margin-block-start: var(--size-500);
       font-size: clamp(var(--size-400), (100vw - 1.5rem) / 16, 4.7rem);
@@ -414,10 +418,6 @@ table {
     line-height: var(--size-300);
   }
 
-  /* .key-content.address {
-    inline-size: max-content;
-  } */
-
   .key-container p {
     margin-block: var(--size-50);
     margin-inline-start: 0;
@@ -466,16 +466,14 @@ table {
     border-radius: var(--radius);
     margin-block: var(--size-50);
     padding: var(--size-100);
-    padding-inline: var(--gutter);
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    column-gap: clamp(var(--gutter), var(--gutter) + 2vw, var(--gutter) * 2);
+    padding-inline: var(--size-100);
+    display: flex;
+    flex-direction: column;
   }
 
   label, 
   input, 
   textarea {
-    margin-block: var(--size-50);
     padding-block: var(--size-50);
   }
 
@@ -490,20 +488,38 @@ table {
     inline-size: 100%;
     font-family: var(--content-font);
     font-size: 18px;
-    border: var(--border-size) solid var(--border-color);
+    background-color: var(--ivory);
+    border: var(--border-size) solid var(--base-green);
     border-radius: var(--radius);
-  }
-
-  label {
-    text-align: end; 
   }
 
   input[type="submit"] {
     background-color: var(--button-green);
     color: var(--highlight-background-green);
     border-color: var(--button-green);
-    grid-area: 4 / 2 / 4 / 3;
     cursor: pointer;
+    margin-block-start: var(--size-100);
+  }
+
+  @media (min-width: 19.85rem) {
+    form {
+      padding-inline: var(--gutter);
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      column-gap: clamp(var(--gutter), var(--gutter) + 2vw, var(--gutter) * 2);
+    }
+    label, 
+    input, 
+    textarea {
+      margin-block: var(--size-50);
+    }
+    input[type="submit"] {
+      grid-area: 4 / 2 / 4 / 3;
+      margin-block-start: 0;
+    }
+    label {
+      text-align: end; 
+    }
   }
 
   /* images */
@@ -528,7 +544,7 @@ table {
   h2 a:focus,
   .key-content a:hover,
   .key-content a:focus {
-    color: var(--highlight-text-green);
+    color: var(--highlight-background-green);
   }
 
   /* TO-DO: include transition for bold, so it fades into it ; not so jumpy */
@@ -554,15 +570,15 @@ table {
   }
 
   input:focus,
-  textarea:focus,
-  input[type="submit"]:hover {
-    border: 5px solid var(--highlight-background-green);
+  textarea:focus {
+    border: 5px solid var(--border-color);
   }
 
   input[type="submit"]:focus,
   input[type="submit"]:hover {
     background-color: var(--highlight-background-green);
     color:var(--ivory);
+    border-color: var(--highlight-background-green);
   }
 
   input[type="submit"]:active {
