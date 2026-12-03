@@ -35,7 +35,7 @@ footer, header, hgroup, menu, nav, section {
 	display: block;
 }
 body {
-	line-height: 1;
+  line-height: 1;
 }
 ol, ul {
 	list-style: none;
@@ -307,7 +307,6 @@ table {
 
 @layer components {
   /* Add reusable components such as buttons, cards, callouts, and forms here. */
-  /* Its own thing */
 
   /* cards */
   .card {
@@ -378,7 +377,7 @@ table {
     --rate-fast: calc(var(--rate-slow) + (100% - 30rem) * 0.5);
     --gutter: min(var(--size-500),
         max(var(--rate-slow), var(--rate-fast)));
-    padding-inline-start: var(--gutter);
+    padding-inline: var(--gutter);
 
     /* background-color: white; */
     margin-block-start: var(--space-for-images);
@@ -400,10 +399,13 @@ table {
     font-size: var(--size-300);
     font-weight: var(--medium-weight);
   }
-
-  .key-content.address {
-    inline-size: max-content;
+  .key-content p {
+    line-height: var(--size-300);
   }
+
+  /* .key-content.address {
+    inline-size: max-content;
+  } */
 
   .key-container p {
     margin-block: var(--size-50);
@@ -420,69 +422,30 @@ table {
     display: none;
   }
 
-  /* home page */
-  @media (min-width: 46rem) {
-    .key-header {
-      grid-area: hd;
-    }
-
-    .address,
-    .hours {
-      grid-area: item;
-    }
-
-    .home-page.key-parent {
-      padding-inline-start: 0;
-    }
-
-    .home-page .key-container {
-      display: grid;
-      grid-template-columns: repeat(10, 1fr);
-      align-items: baseline;
-      grid-template-areas:
-        ". hd hd hd hd item item item item item"
-    }
-
-    .home-page .key-container h2 {
-      margin: 0;
-    }
-
-    .map {
-      display: block;
-    }
+  .key-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: var(--size-50) var(--size-300);
+    align-items: baseline;
+  }
+  .key-container h2 {
+    margin: 0;
   }
 
-  /* contact page */
-  @media (min-width: 49rem) {
-    .contact {
-      grid-area: item;
-    }
-
-    .contact-page.key-parent {
-      padding-inline-start: 0;
-    }
-
-    .contact-page .key-container {
-      display: grid;
-      grid-template-columns: repeat(10, 1fr);
-      align-items: baseline;
-      grid-template-areas:
-        ". hd hd hd hd item item item item item"
-    }
-
-    .key-container h2 {
-      margin: 0;
-    }
-
-    .contact {
-      justify-self: flex-end;
-      padding-inline-end: var(--size-400);
+  /* home page */
+  @media (min-width: 46rem) {
+    .map {
+      display: block;
     }
   }
 
   .required {
     color: var(--important-red);
     font-weight: var(--medium-weight);
+  }
+
+  #dusk {
+    display: inline-flex;
   }
 
   /* form */
