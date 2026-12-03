@@ -68,6 +68,7 @@ table {
   :root {
     --grey: #1A3344;
     --ivory: #fffef4;
+    --button-green: #7ce1b4;
     --highlight-text-green: #53bf8f;
     --base-green: #33835f;
     --highlight-background-green: #2E514C;
@@ -93,8 +94,17 @@ table {
 
     --space-for-images: clamp(var(--size-100) + 1vw, 2vw, var(--size-200));
 
+    --border-size: 5px;
+    --border-color: var(--highlight-text-green);
+
     --radius: 0.75rem;
     --focus: 3px solid var(--base);
+
+    /* AI suggested, will redo */
+    --rate-slow: calc(1rem + (100% - 20rem) * 0.20);
+    --rate-fast: calc(var(--rate-slow) + (100% - 30rem) * 0.5);
+    --gutter: min(var(--size-500),
+        max(var(--rate-slow), var(--rate-fast)));
   }
 
   html {
@@ -132,7 +142,7 @@ table {
 
   /*  header  */
   h1 {
-    font-size: calc(var(--size-200) + 5vw);
+    font-size: calc(var(--size-200) + 4vw);
     font-weight: var(--heavy-weight);
     line-height: 1.125;
     margin-block-end: clamp(var(--size-100) + 1vw, 2vw, var(--size-200));
@@ -141,13 +151,10 @@ table {
   .title {
     display: block;
     text-align: left;
+    overflow-wrap: break-word;
   }
-
-  @media (min-width: 360px) {
-    h1 {
-      font-size: var(--size-400);
-    }
-
+  /* use container */
+  @container (min-width: 300px) {
     .title {
       text-align: center;
     }
@@ -213,6 +220,7 @@ table {
   }
   header {
     text-align: center;
+    container-type: inline-size;
   }
 
   nav ul {
@@ -292,13 +300,21 @@ table {
     .about-image-container {
       display: flex;
       justify-content: center;
-      background-color: var(--decoration-background);
+      background-color: var(--base-green);
+      border: var(--border-size) solid var(--border-color);
+      border-radius: var(--radius);
       padding: 2rem;
       gap: 1.5rem;
     }
     .about-image {
       width: 18rem;
       height: 100%;
+      border: var(--border-size) solid var(--border-color);
+    }
+
+    .about-image-container figcaption {
+      font-weight: var(--medium-weight);
+      color: var(--ivory);
     }
   }
 }
@@ -372,11 +388,6 @@ table {
      Issue is, the content isn't aligned down the center
   */
   .key-parent {
-    /* AI suggested, will redo */
-    --rate-slow: calc(1rem + (100% - 20rem) * 0.20);
-    --rate-fast: calc(var(--rate-slow) + (100% - 30rem) * 0.5);
-    --gutter: min(var(--size-500),
-        max(var(--rate-slow), var(--rate-fast)));
     padding-inline: var(--gutter);
 
     /* background-color: white; */
@@ -450,7 +461,49 @@ table {
 
   /* form */
   form {
+    background-color: var(--base-green);
+    color: var(--ivory);
+    border-radius: var(--radius);
     margin-block: var(--size-50);
+    padding: var(--size-100);
+    padding-inline: var(--gutter);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    column-gap: clamp(var(--gutter), var(--gutter) + 2vw, var(--gutter) * 2);
+  }
+
+  label, 
+  input, 
+  textarea {
+    margin-block: var(--size-50);
+    padding-block: var(--size-50);
+  }
+
+  label,
+  input[type="submit"] {
+    font-family: var(--headers-font);
+    font-weight: var(--medium-weight);
+  }
+
+  input, 
+  textarea {
+    inline-size: 100%;
+    font-family: var(--content-font);
+    font-size: 18px;
+    border: var(--border-size) solid var(--border-color);
+    border-radius: var(--radius);
+  }
+
+  label {
+    text-align: end; 
+  }
+
+  input[type="submit"] {
+    background-color: var(--button-green);
+    color: var(--highlight-background-green);
+    border-color: var(--button-green);
+    grid-area: 4 / 2 / 4 / 3;
+    cursor: pointer;
   }
 
   /* images */
@@ -482,7 +535,10 @@ table {
   a[aria-current="page"],
   a:active,
   a:hover,
-  a:focus {
+  a:focus,
+  input[type="submit"]:active,
+  input[type="submit"]:hover,
+  input[type="submit"]:focus {
     font-weight: var(--heavy-weight);
     text-decoration: underline;
   }
@@ -495,6 +551,24 @@ table {
   li:hover,
   li.card:hover {
     background-color: var(--highlight-background-green);
+  }
+
+  input:focus,
+  textarea:focus,
+  input[type="submit"]:hover {
+    border: 5px solid var(--highlight-background-green);
+  }
+
+  input[type="submit"]:focus,
+  input[type="submit"]:hover {
+    background-color: var(--highlight-background-green);
+    color:var(--ivory);
+  }
+
+  input[type="submit"]:active {
+    background-color: var(--important-red);
+    color: var(--ivory);
+    border-color: var(--important-red);
   }
 }
 
