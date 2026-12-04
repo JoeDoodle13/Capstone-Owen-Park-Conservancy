@@ -407,7 +407,8 @@ table {
     }
   }
 
-  /* important information */
+
+  /* key information */
   .key-parent {
     padding-inline: var(--gutter);
     margin-block-start: var(--space-for-images);
@@ -433,18 +434,15 @@ table {
   .key-content p {
     line-height: var(--size-300);
   }
-
   .key-container p {
     margin-block: var(--size-50);
     margin-inline-start: 0;
   }
-
   .note {
     font-style: italic;
     font-size: 1.125rem;
     font-weight: var(--light-weight);
   }
-
   .key-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
@@ -454,16 +452,27 @@ table {
   .key-container h2 {
     margin: 0;
   }
+  @media (min-width: 75rem) {
+    .key-information {
+      display: grid;
+      grid-template-columns:  0.75fr 1fr;
+    }
+    .key-parent.contact-page {
+      margin-block-start: 7rem;
+      margin-inline-end: 3rem;
+    }
+  }
 
-  /* home page */
+
+  /* asterisk and note */
   .required {
     color: var(--important-red);
     font-weight: var(--medium-weight);
   }
-
   #dusk {
     display: inline-flex;
   }
+
 
   /* form */
   form {
@@ -477,19 +486,16 @@ table {
     display: flex;
     flex-direction: column;
   }
-
   label, 
   input, 
   textarea {
     padding-block: var(--size-50);
   }
-
   label,
   input[type="submit"] {
     font-family: var(--headers-font);
     font-weight: var(--medium-weight);
   }
-
   input, 
   textarea {
     inline-size: 100%;
@@ -499,7 +505,6 @@ table {
     border: var(--border-size) solid var(--border-green);
     border-radius: var(--radius);
   }
-
   input[type="submit"] {
     background-color: var(--button-green);
     color: var(--ivory);
@@ -507,7 +512,6 @@ table {
     cursor: pointer;
     margin-block-start: var(--size-100);
   }
-
   @media (min-width: 19.85rem) {
     form {
       padding-inline: var(--gutter);
@@ -526,6 +530,12 @@ table {
     }
     label {
       text-align: end; 
+    }
+  }
+  @media (min-width: 75rem) {
+    form {
+      margin-block-start: 7rem;
+      margin-inline-end: 3rem;
     }
   }
 
