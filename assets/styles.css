@@ -151,12 +151,23 @@ table {
     text-align: left;
     overflow-wrap: break-word;
   }
-  @container (min-width: 18rem) {
+  
+  @container header (min-width: 18rem) {
     h1 {
       font-size: calc(var(--size-200) + 3vw);
     }
     .title {
       text-align: center;
+    }
+  }
+  @supports not (container-type: inline-size) {
+    @media (min-width: 20rem) {
+      h1 {
+        font-size: calc(var(--size-200) + 3vw);
+      }
+      .title {
+        text-align: center;
+      }
     }
   }
 
@@ -231,6 +242,7 @@ table {
   header {
     text-align: center;
     container-type: inline-size;
+    container-name: header;
   }
 
   nav ul {
