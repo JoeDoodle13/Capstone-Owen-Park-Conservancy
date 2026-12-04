@@ -73,7 +73,8 @@ table {
     --base-green: #276248;
     --button-green: var(--dark-highlight-green);
     --dark-highlight-green: #143b35;
-    --important-red: #FF4D2E;
+    --important-red: #FFDD33;
+    --on-click-red: #FF4D2E;
     --grey: #1B1D1D;
     --unavailable: #C3C6C5;
 
@@ -444,10 +445,6 @@ table {
     font-weight: var(--light-weight);
   }
 
-  .map {
-    display: none;
-  }
-
   .key-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
@@ -459,12 +456,6 @@ table {
   }
 
   /* home page */
-  @media (min-width: 46rem) {
-    .map {
-      display: block;
-    }
-  }
-
   .required {
     color: var(--important-red);
     font-weight: var(--medium-weight);
@@ -593,7 +584,7 @@ table {
 
   input:focus,
   textarea:focus {
-    border: 5px solid var(--border-color);
+    border: var(--border-size) solid var(--border-color);
   }
 
   input[type="submit"]:focus,
@@ -604,9 +595,9 @@ table {
   }
 
   input[type="submit"]:active {
-    background-color: var(--important-red);
+    background-color: var(--on-click-red);
     color: var(--ivory);
-    border-color: var(--important-red);
+    border-color: var(--on-click-color);
   }
 }
 
@@ -626,7 +617,7 @@ table {
 
   /* Keep this layer small. Use it only for intentional exceptions. */
   a:active {
-    color: var(--important-red);
+    color: var(--on-click-red);
   }
   li:has(> .about-nav):hover {
     border-radius: var(--radius) 0 0 var(--radius);
