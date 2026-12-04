@@ -68,16 +68,10 @@ table {
   :root {
     --grey: #1A3344;
     --ivory: #fffef4;
-    --button-green: #7ce1b4;
-    --highlight-text-green: #53bf8f;
-    /* #53bf8f; */
+    --highlight-text-green: #8CD4B4;
+    --button-green: var(--highlight-text-green);
     --base-green: #33835f;
-    /* #216345; */
     --highlight-background-green: #2E514C;
-    --decoration-background: 
-    /* #ffec1c8a; */
-    /* #53bf8e6c; */
-    #2E514C;
     --important-red: #FF4D2E;
 
     --light-weight: 400;
@@ -115,6 +109,7 @@ table {
 
   body {
     font-family: var(--content-font);
+    color: var(--highlight-background-green);
     line-height: 1.5;
     font-size: 1.125rem;
     margin-inline: clamp(0.75rem, 0.75rem + 3vw, var(--size-400));
@@ -208,8 +203,22 @@ table {
     color: var(--ivory);
   }
 
+
+  /* footer */
   footer {
-    margin-block-start: min(calc(6rem + 10vw), 14rem);
+    margin-block-start: min(calc(16rem + 10vw), 24rem);
+    padding-block: 2rem;
+    background-color: var(--highlight-background-green);
+    text-align: center;
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+  footer p {
+    margin-block: 0;
+    padding: 0.75rem;
+    inline-size: 100%;
+    width: min(95%, 70% + 9rem, 60rem);
+    color: var(--ivory);
+    font-size: 1rem;
   }
 }
 
@@ -218,7 +227,7 @@ table {
   /* Does it place major regions of the page, ie header, main grid, footer, etc */
   
   header,
-  main {
+  main, footer {
     margin-inline: auto;
     width: min(100%, 70% + 9rem, 60rem);
   }
@@ -313,7 +322,7 @@ table {
     .about-image {
       width: 18rem;
       height: 100%;
-      border: var(--border-size) solid var(--border-color);
+      border: var(--border-size) solid var(--base-green);
     }
 
     .about-image-container figcaption {
@@ -387,16 +396,10 @@ table {
   }
 
   /* important information */
-
-  /* If I end up adding a background behind important info:
-     Issue is, the content isn't aligned down the center
-  */
   .key-parent {
     padding-inline: var(--gutter);
-
-    /* background-color: white; */
     margin-block-start: var(--space-for-images);
-    border: 2px solid var(--highlight-text-green);
+    border: 2px solid var(--base-green);
     border-radius: 2rem;
     padding-block-end: var(--size-300);
   }
@@ -605,6 +608,15 @@ table {
   /* Keep this layer small. Use it only for intentional exceptions. */
   a:active {
     color: var(--important-red);
+  }
+  li:has(> .about-nav):hover {
+    border-radius: var(--radius) 0 0 var(--radius);
+  }
+  li:has(> .contact-nav):hover {
+    border-radius: 0 var(--radius) var(--radius) 0;
+  }
+  footer p a {
+    color: var(--highlight-text-green);
   }
 }
 
