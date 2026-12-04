@@ -45,11 +45,11 @@
                     ./assets/images+icons/leaves-lit-by-sunlight-560.jpg 560w, 
                     ./assets/images+icons/leaves-lit-by-sunlight-960.jpg 960w, 
                     ./assets/images+icons/leaves-lit-by-sunlight-1920.jpg 1920w"
-                sizes="(min-width: 60rem) 960px, calc(100vw - 6rem)"
+                sizes="(min-width: 60rem) 960px, 100vw"
             >
             <img class="hero contact-image"
                 src="./assets/images+icons/leaves-lit-by-sunlight-960.jpg" 
-                alt="Small leaves, turned lime green by the sunlight, contrasting against the dark green leaves of another tree in the shade in the background."
+                alt="Small leaves, turned lime green by the sunlight."
                 width="960"
                 height="720"
             >
@@ -79,8 +79,8 @@
                 <h2>Volunteer</h2>
                 <p>(text)</p>
             </div>
-            <form>
-                    <label for="name">Full Name</label>
+            <form action="/submit-data" method="post">
+                    <label for="name">Name</label>
                     <input type="text" name="name" id="name">
                     <label for="email">Email</label>
                     <input type="email" name="email" id="email">
