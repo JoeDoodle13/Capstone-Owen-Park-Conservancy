@@ -4,13 +4,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Discover | Owen Park Conservancy</title>
+    <title>Hours, Location, and Overview | Owen Park Conservancy</title>
     <meta name="author" content="Joe Lerche">
-    <meta name="description" content="">
+    <meta name="description" content="Visit Owen Park Conservancy in Madison, Wisconsin. The park's open from dawn to dusk, with hours varying by season. Find the address and directions here.">
     <link rel="stylesheet" href="./assets/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Hours, Location, and Overview | Owen Park Conservancy">
+    <meta property="og:description" content="Visit Owen Park Conservancy in Madison, Wisconsin. The park's open from dawn to dusk, 
+    with hours varying by season. Find the address and directions here.">
+    <meta property="og:type" content="website">
+    <!-- TO DO: add URL when published -->
+    <meta property="og:url" content="">
+    <meta property="og:image" content="./assets/images+icons/trail-winding-960.jpg">
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Park",
+            "name": "Owen Park Conservancy",
+            "description": "Visit Owen Park Conservancy in Madison, Wisconsin: A trail system running through scenic landscapes, 
+            open from dawn to dusk.",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "6021 Old Sauk Rd.",
+                "addressLocality": "Madison",
+                "addressRegion": "WI",
+                "postalCode": "53705"
+            },
+            "image": "./assets/images+icons/trail-winding-960.jpg"
+        }
+    </script>
 </head>
 
 <body>
@@ -44,8 +70,8 @@
                 src="./assets/images+icons/trail-winding-960.jpg" 
                 alt="A dirt trail in the forest during late spring. Daylight seeping through, 
                 illuminating the small saplings on the forest floor."
-                width="960px"
-                height="720px"
+                width="960"
+                height="720"
             />
         </picture>
     </header>
