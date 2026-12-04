@@ -304,7 +304,7 @@ table {
     height: max(43rem, min(43vw, 43rem));
     object-position: 50% 25%;
   }
-  @media (min-width: 60rem) {
+  @media (min-width: 53rem) {
     .about-image-container {
       display: flex;
       justify-content: center;
