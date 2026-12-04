@@ -97,7 +97,6 @@ table {
     --border-size: 5px;
 
     --radius: 0.75rem;
-    --focus: 3px solid var(--base);
 
     --rate-slow: calc(1rem + (100% - 20rem) * 0.20);
     --rate-fast: calc(var(--rate-slow) + (100% - 30rem) * 0.5);
