@@ -66,13 +66,16 @@ table {
 
 @layer base {
   :root {
-    --grey: #1A3344;
     --ivory: #fffef4;
-    --highlight-text-green: #8CD4B4;
-    --button-green: var(--highlight-text-green);
-    --base-green: #33835f;
-    --highlight-background-green: #2E514C;
+    --submit-border-green: #abe4ac;
+    --light-highlight-green: #95d496;
+    --border-green: #33835f;
+    --base-green: #276248;
+    --button-green: var(--dark-highlight-green);
+    --dark-highlight-green: #143b35;
     --important-red: #FF4D2E;
+    --grey: #1B1D1D;
+    --unavailable: #C3C6C5;
 
     --light-weight: 400;
     --medium-weight: 600;
@@ -91,7 +94,6 @@ table {
     --space-for-images: clamp(var(--size-100) + 1vw, 2vw, var(--size-200));
 
     --border-size: 5px;
-    --border-color: var(--highlight-text-green);
 
     --radius: 0.75rem;
     --focus: 3px solid var(--base);
@@ -108,7 +110,7 @@ table {
 
   body {
     font-family: var(--content-font);
-    color: var(--highlight-background-green);
+    color: var(--dark-highlight-green);
     line-height: 1.5;
     font-size: 1.125rem;
     margin-inline: clamp(0.75rem, 0.75rem + 3vw, var(--size-400));
@@ -149,7 +151,6 @@ table {
     text-align: left;
     overflow-wrap: break-word;
   }
-  /* use container */
   @container (min-width: 18rem) {
     h1 {
       font-size: calc(var(--size-200) + 3vw);
@@ -182,7 +183,6 @@ table {
 
   p {
     margin-block: var(--size-100);
-    /* to make it grow less fast, adjusts Xvw */
     margin-inline: min(100%, 6vw - var(--size-100), var(--size-400))
   }
 
@@ -196,8 +196,6 @@ table {
     font-weight: var(--medium-weight);
     font-family: var(--headers-font);
   }
-
-  /* TO-DO: round edges of about and contact when highlighted */
   nav a {
     color: var(--ivory);
   }
@@ -207,7 +205,7 @@ table {
   footer {
     margin-block-start: min(calc(16rem + 10vw), 24rem);
     padding-block: 2rem;
-    background-color: var(--highlight-background-green);
+    background-color: var(--base-green);
     text-align: center;
     border-radius: var(--radius) var(--radius) 0 0;
   }
@@ -241,18 +239,15 @@ table {
     justify-content: space-around;
     align-items: center;
   }
-
   nav li {
     flex: 1;
     padding-block: var(--size-100);
     /* padding-inline: calc(var(--size-50) + 3vw); */
   }
-
   @media (min-width: 360px) {
     nav ul {
       flex-wrap: nowrap;
     }
-
     nav li {
       padding: var(--size-100);
     }
@@ -308,13 +303,12 @@ table {
     height: max(43rem, min(43vw, 43rem));
     object-position: 50% 25%;
   }
-
   @media (min-width: 60rem) {
     .about-image-container {
       display: flex;
       justify-content: center;
-      background-color: var(--highlight-background-green);
-      border: var(--border-size) solid var(--border-color);
+      background-color: var(--base-green);
+      border: var(--border-size) solid var(--border-green);
       border-radius: var(--radius);
       padding: 2rem;
       gap: 1.5rem;
@@ -322,12 +316,21 @@ table {
     .about-image {
       width: 18rem;
       height: auto;
-      border: var(--border-size) solid var(--base-green);
+      border: var(--border-size) solid var(--border-green);
     }
-
     .about-image-container figcaption {
       font-weight: var(--medium-weight);
       color: var(--ivory);
+    }
+  }
+
+  @media (min-width: 75rem) {
+    .trail {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .trail-container figure {
+      margin-block-start: 7rem;
     }
   }
 }
@@ -341,56 +344,64 @@ table {
   .card {
     background-color: var(--base-green);
     color: var(--ivory);
+    border: var(--border-size) solid var(--border-green);
     border-radius: var(--radius);
     padding: var(--size-100);
     margin: 1rem;
   }
-
   h3,
   .card p {
     margin-inline-start: var(--size-50);
   }
-
-  .info {
+  .info span {
     display: block;
     text-align: center;
     line-height: 2.5rem;
   }
-
+  .groom-status {
+    inline-size: fit-content;
+    padding:var(--size-50);
+    border-radius:var(--radius);
+  }
+  /* unavailable */
+  .groom-status {
+    background-color:var(--unavailable);
+    color:var(--grey);
+    text-transform: uppercase;
+  }
+  /* available */
+  /* .groom-status {
+    background-color:var(--border-green);
+    color:var(--ivory);
+  } */
   @media (min-width: 24rem) {
-    .info {
+    .info span {
       display: inline;
       text-align: right;
     }
   }
-
   @media (min-width: 38rem) {
     .card {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       align-items: center;
     }
-
     h3 {
       margin-inline-start: var(--size-100);
     }
-
     .card p {
       margin-inline-end: var(--size-50);
     }
   }
-
   @media (min-width: 53rem) {
-    .card-container {
+    .info .card-container {
       display: flex;
     }
-
-    .card {
+    .info .card {
       display: block;
       flex: 1;
     }
-
-    h3 {
+    .info h3 {
       margin-inline-start: var(--size-50);
     }
   }
@@ -399,23 +410,24 @@ table {
   .key-parent {
     padding-inline: var(--gutter);
     margin-block-start: var(--space-for-images);
-    border: 2px solid var(--base-green);
+    background-color: var(--base-green);
+    border: var(--border-size) solid var(--border-green);
     border-radius: 2rem;
     padding-block-end: var(--size-300);
   }
-
   .key-container {
     margin-block-start: var(--size-400);
     margin-block-end: var(--size-50);
   }
-
+  .key-container,
+  .key-header {
+    color: var(--ivory);
+  }
   .key-header {
     font-weight: var(--light-weight);
   }
-
   .key-content {
     font-size: var(--size-300);
-    font-weight: var(--medium-weight);
   }
   .key-content p {
     line-height: var(--size-300);
@@ -464,8 +476,9 @@ table {
 
   /* form */
   form {
-    background-color: var(--highlight-background-green);
+    background-color: var(--base-green);
     color: var(--ivory);
+    border: var(--border-size) solid var(--border-green);
     border-radius: var(--radius);
     margin-block: var(--size-50);
     padding: var(--size-100);
@@ -492,14 +505,14 @@ table {
     font-family: var(--content-font);
     font-size: 18px;
     background-color: var(--ivory);
-    border: var(--border-size) solid var(--base-green);
+    border: var(--border-size) solid var(--border-green);
     border-radius: var(--radius);
   }
 
   input[type="submit"] {
     background-color: var(--button-green);
-    color: var(--highlight-background-green);
-    border-color: var(--button-green);
+    color: var(--ivory);
+    border-color: var(--base-green);
     cursor: pointer;
     margin-block-start: var(--size-100);
   }
@@ -544,10 +557,8 @@ table {
   h1 a:hover,
   h1 a:focus,
   h2 a:hover,
-  h2 a:focus,
-  .key-content a:hover,
-  .key-content a:focus {
-    color: var(--highlight-background-green);
+  h2 a:focus {
+    color: var(--dark-highlight-green);
   }
 
   @supports (transition: font-weight 0.5s ease) {
@@ -570,13 +581,14 @@ table {
   }
 
   nav a:link,
-  nav a:visited {
+  nav a:visited,
+  .key-content a:link,
+  .key-content a:visited {
     color: var(--ivory);
   }
 
-  li:hover,
-  li.card:hover {
-    background-color: var(--highlight-background-green);
+  nav li:hover {
+    background-color: var(--dark-highlight-green);
   }
 
   input:focus,
@@ -586,9 +598,9 @@ table {
 
   input[type="submit"]:focus,
   input[type="submit"]:hover {
-    background-color: var(--highlight-background-green);
-    color:var(--ivory);
-    border-color: var(--highlight-background-green);
+    background-color: var(--light-highlight-green);
+    color:var(--dark-highlight-green);
+    border-color: var(--submit-border-green);
   }
 
   input[type="submit"]:active {
@@ -623,7 +635,7 @@ table {
     border-radius: 0 var(--radius) var(--radius) 0;
   }
   footer p a {
-    color: var(--highlight-text-green);
+    color: var(--light-highlight-green);
   }
 }
 

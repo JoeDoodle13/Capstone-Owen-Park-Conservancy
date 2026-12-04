@@ -58,8 +58,8 @@
     </header>
     <main>
         
-        <section>
-            <h2><span class="info">Know before</span> <span class="info">you go</span></h2>
+        <section class="info">
+            <h2><span>Know before</span> <span>you go</span></h2>
             <ul class="card-container">
                 <li class="card">
                     <h3>Pets:</h3>
@@ -76,44 +76,48 @@
             </ul>
         </section>
 
-        <section>
-            <h2>
-                <a 
-                    href="https://www.cityofmadison.com/parks/documents/maps/OwenAllSeasonTrailMap.pdf" 
-                    target="_blank" 
-                    rel="noopener noreferrer">
-                    Trails
-                    <img src="./assets/images+icons/external-icon.svg" alt="">
-                </a>
-            </h2>
-            <p>The park is characterized by a wide variety of landscapes with continuous, branching trails running through them. Upon entering the parking lot, there are immediately a few options to choose from. To the west is a wooded hilly trail with a total of 0.3 mi. To the east, the rest of the park opens up, with the forest enclosing patches of prairies and oak savannas. Walking the perimeter, following the edge of the tree line, totals to 0.9 mi. Continuing south east, you’ll encounter a small wetland, housing a few ponds. </p>
-            <figure class="content-image-container">
-                <picture>
-                    <source
-                        type="image/webp"
-                        srcset="
-                            ./assets/images+icons/trail-with-tree-foreground-560.webp 560w, 
-                            ./assets/images+icons/trail-with-tree-foreground-960.webp 960w, 
-                            ./assets/images+icons/trail-with-tree-foreground-1920.webp 1920w"
-                        sizes="(min-width: 60rem) 960px, calc(100vw - 6rem)"
-                    />
-                    <source
-                        type="image/jpeg"
-                        srcset="
-                            ./assets/images+icons/trail-with-tree-foreground-560.jpg 560w, 
-                            ./assets/images+icons/trail-with-tree-foreground-960.jpg 960w, 
-                            ./assets/images+icons/trail-with-tree-foreground-1920.jpg 1920w"
-                        sizes="(min-width: 60rem) 960px, calc(100vw - 6rem)"
-                    />
-                    <img class="content-image"
-                        src="./assets/images+icons/trail-with-tree-foreground-960.jpg" 
-                        alt="The forest trail, turning to the right, behind a narrow oak tree with dense foliage on all sides, all lit up during a summer evening."
-                        width="960"
-                        height="720"
-                    />
-                </picture>
-                <figcaption>A section of the trail that's heavily forested with somewhat hilly terrain.</figcaption>
-            </figure>
+        <section class="trail">
+            <div class="trail-container">
+                <h2>
+                    <a 
+                        href="https://www.cityofmadison.com/parks/documents/maps/OwenAllSeasonTrailMap.pdf" 
+                        target="_blank" 
+                        rel="noopener noreferrer">
+                        Trails
+                        <img src="./assets/images+icons/external-icon.svg" alt="">
+                    </a>
+                </h2>
+                <p>The park is characterized by a wide variety of landscapes with continuous, branching trails running through them. Upon entering the parking lot, there are immediately a few options to choose from. To the west is a wooded hilly trail with a total of 0.3 mi. To the east, the rest of the park opens up, with the forest enclosing patches of prairies and oak savannas. Walking the perimeter, following the edge of the tree line, totals to 0.9 mi. Continuing south east, you’ll encounter a small wetland, housing a few ponds. </p>
+            </div>
+            <div class="trail-container">
+                <figure class="content-image-container">
+                    <picture>
+                        <source
+                            type="image/webp"
+                            srcset="
+                                ./assets/images+icons/trail-with-tree-foreground-560.webp 560w, 
+                                ./assets/images+icons/trail-with-tree-foreground-960.webp 960w, 
+                                ./assets/images+icons/trail-with-tree-foreground-1920.webp 1920w"
+                            sizes="(min-width: 60rem) 960px, calc(100vw - 6rem)"
+                        />
+                        <source
+                            type="image/jpeg"
+                            srcset="
+                                ./assets/images+icons/trail-with-tree-foreground-560.jpg 560w, 
+                                ./assets/images+icons/trail-with-tree-foreground-960.jpg 960w, 
+                                ./assets/images+icons/trail-with-tree-foreground-1920.jpg 1920w"
+                            sizes="(min-width: 60rem) 960px, calc(100vw - 6rem)"
+                        />
+                        <img class="content-image"
+                            src="./assets/images+icons/trail-with-tree-foreground-960.jpg" 
+                            alt="The forest trail, turning to the right, behind a narrow oak tree with dense foliage on all sides, all lit up during a summer evening."
+                            width="960"
+                            height="720"
+                        />
+                    </picture>
+                    <figcaption>A section of the trail that's heavily forested with somewhat hilly terrain.</figcaption>
+                </figure>
+            </div>
         </section>
 
         <section>
@@ -146,8 +150,8 @@
                 <figcaption>(caption)</figcaption>
             </figure>
             <li class="card">
-                <h3>Trail Status</h3>
-                <p>(text)</p>
+                <h3>Last groomed:</h3>
+                <p class="groom-status">Closed for season</p>
             </li>
             <p>(text)</p>
             <figure class="content-image-container">
