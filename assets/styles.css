@@ -91,11 +91,9 @@ table {
     --size-300: 2rem;
     --size-400: 3rem;
     --size-500: 4rem;
-
     --space-for-images: clamp(var(--size-100) + 1vw, 2vw, var(--size-200));
 
     --border-size: 5px;
-
     --radius: 0.75rem;
 
     --rate-slow: calc(1rem + (100% - 20rem) * 0.20);
@@ -623,7 +621,7 @@ table {
   input:focus,
   textarea:focus {
     outline: var(--border-size) solid var(--light-highlight-green);
-    border: var(--border-size) solid var(--border-color);
+    border: var(--border-size) solid var(--border-green);
   }
 
   input[type="submit"]:focus,
@@ -672,7 +670,3 @@ table {
     color: var(--ivory);
   }
 }
-
-
-/* @media print { }  */
-/* Add print improvements here. */
