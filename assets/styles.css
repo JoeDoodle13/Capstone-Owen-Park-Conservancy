@@ -598,12 +598,14 @@ table {
 
   h2 a:focus {
     border: var(--border-size) solid var(--ivory);
+    border-radius: var(--radius);
   }
 
   nav a:focus,
   .key-content a:focus,
   p a:focus {
     border: var(--border-size) solid var(--border-green);
+    border-radius: var(--radius);
     outline: 3px solid var(--ivory);
   }
 
@@ -620,8 +622,8 @@ table {
 
   input:focus,
   textarea:focus {
-    outline: var(--border-size) solid var(--light-highlight-green);
     border: var(--border-size) solid var(--border-green);
+    outline: var(--border-size) solid var(--light-highlight-green);
   }
 
   input[type="submit"]:focus,
@@ -631,7 +633,6 @@ table {
     border: var(--border-size) solid var(--submit-border-green);
     outline: var(--border-size) solid var(--base-green);
   }
-
   input[type="submit"]:active {
     background-color: var(--on-click-red);
     color: var(--ivory);
