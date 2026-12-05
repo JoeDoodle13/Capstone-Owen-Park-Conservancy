@@ -69,6 +69,7 @@ table {
     --ivory: #fffef4;
     --submit-border-green: #abe4ac;
     --light-highlight-green: #95d496;
+    --text-light-highlight-green: #5E9B6F;
     --border-green: #33835f;
     --base-green: #276248;
     --button-green: var(--dark-highlight-green);
@@ -273,7 +274,7 @@ table {
   @media (min-width: 43rem) {
     img.hero{
       width: 100%;
-      height: max(27rem, min(27vw, 27rem));
+      height: 27rem;
       object-fit: cover;
       object-position: center;
     }
@@ -303,7 +304,7 @@ table {
   }
   .content-image {
     width: 100%;
-    height: max(34rem, min(34vw, 34rem));
+    height: 34rem;
     object-fit: cover;
     object-position: 50% 75%;
   }
@@ -312,10 +313,10 @@ table {
     object-position: 50% 50%;
   }
   .ski-trail {
-    height: max(27rem, min(27vw, 27rem));
+    height: 27rem;
   }
   .trail-with-plants-foreground {
-    height: max(43rem, min(43vw, 43rem));
+    height: 43rem;
     object-position: 50% 25%;
   }
   @media (min-width: 53rem) {
@@ -570,7 +571,7 @@ table {
   h1 a:focus,
   h2 a:hover,
   h2 a:focus {
-    color: var(--dark-highlight-green);
+    color: var(--text-light-highlight-green);
   }
 
   @supports (transition: font-weight 0.5s ease) {
