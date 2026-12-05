@@ -594,8 +594,11 @@ table {
   }
 
   a:focus {
-    border: var(--border-size) solid var(--ivory);
     outline: var(--border-size) solid var(--dark-highlight-green);
+  }
+
+  h2 a:focus {
+    border: var(--border-size) solid var(--ivory);
   }
 
   nav a:focus,
@@ -662,7 +665,10 @@ table {
     border-radius: 0 var(--radius) var(--radius) 0;
   }
   footer p a {
-    color: var(--light-highlight-green);
+    color: var(--submit-border-green);
+  }
+  footer p a:focus {
+    color: var(--ivory);
   }
 }
 
