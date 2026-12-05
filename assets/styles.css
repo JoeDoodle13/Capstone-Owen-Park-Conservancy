@@ -281,6 +281,10 @@ table {
   }
 
   /* images */
+  figure img,
+  .hero {
+      border: var(--border-size) solid var(--border-green);
+  }
   .about-image-container,
   .content-image-container {
     text-align: center;
@@ -319,8 +323,8 @@ table {
     .about-image-container {
       display: flex;
       justify-content: center;
-      background-color: var(--base-green);
-      border: var(--border-size) solid var(--border-green);
+      /* background-color: var(--base-green); */
+      /* border: var(--border-size) solid var(--border-green); */
       border-radius: var(--radius);
       padding: 2rem;
       gap: 1.5rem;
@@ -328,11 +332,11 @@ table {
     .about-image {
       width: 18rem;
       height: auto;
-      border: var(--border-size) solid var(--border-green);
+      /* border: var(--border-size) solid var(--border-green); */
     }
     .about-image-container figcaption {
       font-weight: var(--medium-weight);
-      color: var(--ivory);
+      /* color: var(--ivory); */
     }
   }
 
@@ -628,7 +632,7 @@ table {
     inline-size: 1px;
     block-size: 1px;
     overflow: hidden;
-    clip: rect(0 0 0 0);
+    clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     clip-path: inset(50%);
   }
