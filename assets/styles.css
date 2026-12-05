@@ -323,8 +323,6 @@ table {
     .about-image-container {
       display: flex;
       justify-content: center;
-      /* background-color: var(--base-green); */
-      /* border: var(--border-size) solid var(--border-green); */
       border-radius: var(--radius);
       padding: 2rem;
       gap: 1.5rem;
@@ -332,7 +330,6 @@ table {
     .about-image {
       width: 18rem;
       height: auto;
-      /* border: var(--border-size) solid var(--border-green); */
     }
     .about-image-container figcaption {
       font-weight: var(--medium-weight);
@@ -596,6 +593,18 @@ table {
     text-decoration: underline;
   }
 
+  a:focus {
+    border: var(--border-size) solid var(--ivory);
+    outline: var(--border-size) solid var(--dark-highlight-green);
+  }
+
+  nav a:focus,
+  .key-content a:focus,
+  p a:focus {
+    border: var(--border-size) solid var(--border-green);
+    outline: 3px solid var(--ivory);
+  }
+
   nav a:link,
   nav a:visited,
   .key-content a:link,
@@ -609,6 +618,7 @@ table {
 
   input:focus,
   textarea:focus {
+    outline: var(--border-size) solid var(--light-highlight-green);
     border: var(--border-size) solid var(--border-color);
   }
 
@@ -616,7 +626,8 @@ table {
   input[type="submit"]:hover {
     background-color: var(--light-highlight-green);
     color:var(--dark-highlight-green);
-    border-color: var(--submit-border-green);
+    border: var(--border-size) solid var(--submit-border-green);
+    outline: var(--border-size) solid var(--base-green);
   }
 
   input[type="submit"]:active {
